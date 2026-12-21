@@ -71,7 +71,6 @@ settings_patch() {
     -F allow_auto_merge=true \
     -F delete_branch_on_merge=true \
     -F allow_update_branch=true \
-    -F allow_forking=true \
     -F has_issues=true \
     -F has_discussions=true \
     -f squash_merge_commit_title=PR_TITLE \
