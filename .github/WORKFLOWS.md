@@ -10,7 +10,7 @@
 | `pr-labeler.yml` | PR | Labels nach geänderten Pfaden |
 | `label-sync.yml` | Push auf `main` | Labels aus `.github/labels.yml` |
 | `version-preview.yml` | PR | Kommentar mit nächster Version |
-| `codeql.yml` | Push, PR, wöchentlich | CodeQL für Kotlin |
+| `codeql.yml` | Push, PR, wöchentlich | CodeQL für Java |
 | `dependency-review.yml` | PR | Abhängigkeiten prüfen |
 | `scorecard.yml` | Push, wöchentlich | OpenSSF Scorecard |
 | `access-audit.yml` | wöchentlich, manuell | Rechte-Audit gegen Policy |

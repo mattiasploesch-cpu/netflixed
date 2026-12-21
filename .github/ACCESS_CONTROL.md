@@ -63,8 +63,8 @@ Normalbetrieb. Break-Glass:
 | Bereich | Owner |
 | --- | --- |
 | `*` (Fallback) | Owner |
-| `app/src/main/kotlin/**/theme/**`, `themes/**` | Theme-Maintainer |
-| `app/src/main/kotlin/**/github/**`, `.github/**` | Owner |
+| `app/src/main/res/**`, `themes/**` | Theme-Maintainer |
+| `app/src/main/java/**/github/**`, `.github/**` | Owner |
 | `app/build.gradle.kts`, `gradle/**`, `scripts/**` | Owner |
 | `docs/**`, `README.md` | Maintainer |
 

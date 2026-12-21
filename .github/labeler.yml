@@ -2,7 +2,7 @@
 area/app:
   - changed-files:
       - any-glob-to-any-file:
-          - "app/src/main/kotlin/**"
+          - "app/src/main/java/**"
           - "app/src/main/res/**"
 
 area/build:

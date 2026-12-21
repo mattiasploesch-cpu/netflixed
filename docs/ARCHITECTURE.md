@@ -2,11 +2,20 @@
 
 ## App
 
-- Sprache: Kotlin
-- Oberfläche: Jetpack Compose (Material 3)
+- Sprache: Java (keine Kotlin-/Compose-Abhängigkeiten)
+- Oberfläche: Activity + XML-Layout (`res/layout/activity_main.xml`)
 - Paket: `at.libmatti.netflixed`
+- Klassen: `MainActivity` (Anzeige), `VersionUtil.getLabel()` (Label, Ziel des Morphe-Patches)
 - `compileSdk = 36`, `minSdk = 28`, `targetSdk = 36`
 - Build-Typen: `debug`, `release`, `playstore`
+
+## Morphe-Patch
+
+Das Patch-Repo `mattiasploesch-cpu/mattis-patches` enthält den Beispiel-Patch
+`Example Patch`. Er findet `Lat/libmatti/netflixed/VersionUtil;->getLabel()`
+per Fingerprint und ruft stattdessen
+`Lat/libmatti/netflixed/morphe/NetflixedExtension;->label()` aus der
+Java-Extension auf. Kompatibel mit Version `1.0.0`.
 
 ## Build
 
