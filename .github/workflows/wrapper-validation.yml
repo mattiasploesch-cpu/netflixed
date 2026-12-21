@@ -14,4 +14,4 @@ permissions:
 jobs:
   validation:
     name: Wrapper validation
-    uses: mattiasploesch-cpu/actions/.github/workflows/wrapper_validation.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/wrapper_validation.yml@main

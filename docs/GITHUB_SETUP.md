@@ -47,16 +47,16 @@ synchronisiert.
 
 ## Reusable Workflows
 
-Alle Workflows liegen zentral im Repo `mattiasploesch-cpu/actions`.
+Alle Workflows liegen zentral im Repo `mattiasploesch-cpu/buildscripts`.
 Die Workflows in `netflixed/.github/workflows/` sind nur Aufrufer mit
 Trigger, `permissions`, `with:` und `secrets: inherit`:
 
 ```yaml
-uses: mattiasploesch-cpu/actions/.github/workflows/release.yml@main
+uses: mattiasploesch-cpu/buildscripts/.github/workflows/release.yml@main
 ```
 
 `build.yml` und `pr-checks.yml` nutzen
-`mattiasploesch-cpu/actions/.github/workflows/android_app.yml@main`.
+`mattiasploesch-cpu/buildscripts/.github/workflows/android_app.yml@main`.
 
 ## Release-Tags
 

@@ -15,7 +15,7 @@ concurrency:
 jobs:
   checks:
     name: PR checks
-    uses: mattiasploesch-cpu/actions/.github/workflows/pr_checks.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/pr_checks.yml@main
     with:
       app_name: netflixed
       gradle_property_prefix: netflixed

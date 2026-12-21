@@ -15,7 +15,7 @@ concurrency:
 jobs:
   build:
     name: Build & lint
-    uses: mattiasploesch-cpu/actions/.github/workflows/android_app.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/android_app.yml@main
     with:
       app_name: netflixed
       gradle_property_prefix: netflixed

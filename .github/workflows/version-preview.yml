@@ -15,5 +15,5 @@ concurrency:
 jobs:
   preview:
     name: Next version
-    uses: mattiasploesch-cpu/actions/.github/workflows/version_preview.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/version_preview.yml@main
     secrets: inherit

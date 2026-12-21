@@ -11,4 +11,4 @@ permissions:
 
 jobs:
   stale:
-    uses: mattiasploesch-cpu/actions/.github/workflows/stale.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/stale.yml@main

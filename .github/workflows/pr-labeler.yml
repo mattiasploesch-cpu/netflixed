@@ -11,4 +11,4 @@ permissions:
 jobs:
   label:
     name: Label by area
-    uses: mattiasploesch-cpu/actions/.github/workflows/pr_labeler.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/pr_labeler.yml@main

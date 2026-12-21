@@ -12,5 +12,5 @@ permissions:
 jobs:
   audit:
     name: Roles and rulesets
-    uses: mattiasploesch-cpu/actions/.github/workflows/access_audit.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/access_audit.yml@main
     secrets: inherit

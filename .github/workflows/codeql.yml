@@ -16,4 +16,4 @@ permissions:
 jobs:
   analyze:
     name: CodeQL
-    uses: mattiasploesch-cpu/actions/.github/workflows/codeql.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/codeql.yml@main

@@ -16,4 +16,4 @@ permissions:
 jobs:
   analysis:
     name: OpenSSF Scorecard
-    uses: mattiasploesch-cpu/actions/.github/workflows/scorecard.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/scorecard.yml@main

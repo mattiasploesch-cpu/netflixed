@@ -12,7 +12,7 @@ Java-Extension.
 Das Repository enthält die komplette GitHub-Infrastruktur:
 
 - **Build & Lint:** `build.yml` ruft den wiederverwendbaren Workflow aus
-  `mattiasploesch-cpu/actions` auf; alle Workflows liegen zentral dort.
+  `mattiasploesch-cpu/buildscripts` auf; alle Workflows liegen zentral dort.
 - **PR-Prüfungen:** Conventional-Commits-Titel, Build, Wrapper-Validierung.
 - **Release:** `release.yml` baut signiertes APK + Play-AAB, erzeugt
   `update.json`, Changelog und ein `PATCH`-Datei-Paket zwischen zwei Versionen.

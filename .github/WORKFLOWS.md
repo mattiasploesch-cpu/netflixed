@@ -2,7 +2,7 @@
 
 | Workflow | Auslöser | Aufgabe |
 | --- | --- | --- |
-| `build.yml` | Push auf `main`, manuell | Build & Lint über `mattiasploesch-cpu/actions` |
+| `build.yml` | Push auf `main`, manuell | Build & Lint über `mattiasploesch-cpu/buildscripts` |
 | `pr-checks.yml` | Pull Request | Conventional-Commits-Titel + Build & Lint |
 | `release.yml` | Tag `v*`, manuell | Signiertes Release, Changelog, Patches, Assets (Tag `vX.Y.Z` normal, `vX.Y.Z-dev*` Prerelease) |
 | `nightly.yml` | täglich 02:00 UTC, manuell | Nightly-Pre-Release |
@@ -17,8 +17,8 @@
 | `stale.yml`, `lock-threads.yml` | täglich | Inaktive Issues/PRs pflegen |
 | `welcome.yml`, `auto-assign.yml`, `pr-size.yml` | Events | Beitragende unterstützen |
 
-Alle Einträge sind Aufrufer (`uses: mattiasploesch-cpu/actions/.github/workflows/<name>.yml@main`).
-Die Schritte liegen im Repo `mattiasploesch-cpu/actions`.
+Alle Einträge sind Aufrufer (`uses: mattiasploesch-cpu/buildscripts/.github/workflows/<name>.yml@main`).
+Die Schritte liegen im Repo `mattiasploesch-cpu/buildscripts`.
 
 ## Lokale Prüfungen
 

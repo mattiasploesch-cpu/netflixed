@@ -13,4 +13,4 @@ permissions:
 
 jobs:
   assign:
-    uses: mattiasploesch-cpu/actions/.github/workflows/auto_assign.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/auto_assign.yml@main

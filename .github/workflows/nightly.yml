@@ -23,7 +23,7 @@ concurrency:
 jobs:
   nightly:
     name: Nightly APK
-    uses: mattiasploesch-cpu/actions/.github/workflows/nightly.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/nightly.yml@main
     with:
       suffix: ${{ inputs.suffix || '' }}
     secrets: inherit

@@ -31,7 +31,7 @@ concurrency:
 jobs:
   release:
     name: Signed release, changelog and patches
-    uses: mattiasploesch-cpu/actions/.github/workflows/release.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/release.yml@main
     with:
       bump: ${{ inputs.bump || 'auto' }}
       draft: ${{ inputs.draft || false }}

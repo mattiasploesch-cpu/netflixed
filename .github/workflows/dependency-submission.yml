@@ -11,4 +11,4 @@ permissions:
 jobs:
   submit:
     name: Submit dependency graph
-    uses: mattiasploesch-cpu/actions/.github/workflows/dependency_submission.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/dependency_submission.yml@main

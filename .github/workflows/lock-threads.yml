@@ -12,4 +12,4 @@ permissions:
 jobs:
   lock:
     name: Lock resolved threads
-    uses: mattiasploesch-cpu/actions/.github/workflows/lock_threads.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/lock_threads.yml@main

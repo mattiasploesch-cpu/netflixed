@@ -10,4 +10,4 @@ permissions:
 jobs:
   review:
     name: Dependency review
-    uses: mattiasploesch-cpu/actions/.github/workflows/dependency_review.yml@main
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/dependency_review.yml@main
