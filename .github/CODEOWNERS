@@ -1,0 +1,12 @@
+# CODEOWNERS – Verantwortungsbereiche.
+# Regeln: Jede Person hier muss auch in .github/access-policy.json stehen.
+
+* @mattiasploesch-cpu
+
+/app/src/main/kotlin/at/libmatti/netflixed/ @mattiasploesch-cpu
+/.github/ @mattiasploesch-cpu
+/app/build.gradle.kts @mattiasploesch-cpu
+/gradle/ @mattiasploesch-cpu
+/scripts/ @mattiasploesch-cpu
+/README.md @mattiasploesch-cpu
+/docs/ @mattiasploesch-cpu

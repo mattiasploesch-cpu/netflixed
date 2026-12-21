@@ -1,0 +1,23 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build & lint
+    uses: mattiasploesch-cpu/buildscripts/.github/workflows/android_app.yml@main
+    with:
+      app_name: netflixed
+      gradle_property_prefix: netflixed
+      play: true
+      upload_artifacts: true

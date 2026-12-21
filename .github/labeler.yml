@@ -1,0 +1,45 @@
+# Path-based labels. Used by .github/workflows/pr-labeler.yml.
+area/app:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "app/src/main/kotlin/**"
+          - "app/src/main/res/**"
+
+area/build:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "app/build.gradle.kts"
+          - "build.gradle.kts"
+          - "settings.gradle.kts"
+          - "gradle/**"
+          - "gradle.properties"
+          - "scripts/**"
+          - "app/proguard-rules.pro"
+
+area/ci:
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/workflows/**"
+
+area/docs:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*.md"
+          - "docs/**"
+
+dependencies:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "gradle/libs.versions.toml"
+          - "gradle/wrapper/**"
+          - "**/build.gradle.kts"
+          - ".github/dependabot.yml"
+
+security:
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/SECURITY.md"
+          - ".github/ACCESS_CONTROL.md"
+          - ".github/rulesets/**"
+          - "keystore.properties"
+          - "**/*.jks"
