@@ -3,7 +3,7 @@
 
 * @mattiasploesch-cpu
 
-/app/src/main/java/at/libmatti/netflixed/ @mattiasploesch-cpu
+/app/src/main/kotlin/at/libmatti/netflixed/ @mattiasploesch-cpu
 /.github/ @mattiasploesch-cpu
 /app/build.gradle.kts @mattiasploesch-cpu
 /gradle/ @mattiasploesch-cpu

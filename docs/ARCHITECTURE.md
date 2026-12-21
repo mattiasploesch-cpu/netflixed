@@ -2,10 +2,12 @@
 
 ## App
 
-- Sprache: Java (keine Kotlin-/Compose-Abhängigkeiten)
-- Oberfläche: Activity + XML-Layout (`res/layout/activity_main.xml`)
+- Sprache: Kotlin
+- Oberfläche: Jetpack Compose (Material 3)
 - Paket: `at.libmatti.netflixed`
-- Klassen: `MainActivity` (Anzeige), `VersionUtil.getLabel()` (Label, Ziel des Morphe-Patches)
+- Quellcode: `MainActivity.kt` (Compose-UI), `VersionUtil.kt` (Label, Ziel des Morphe-Patches)
+- `VersionUtil.kt` nutzt `@file:JvmName("VersionUtil")`, damit der Bytecode
+  `Lat/libmatti/netflixed/VersionUtil;->getLabel()Ljava/lang/String;` lautet.
 - `compileSdk = 36`, `minSdk = 28`, `targetSdk = 36`
 - Build-Typen: `debug`, `release`, `playstore`
 

@@ -48,7 +48,7 @@ wenn dein PR ihn betrifft.
 
 ## Code-Stil
 
-- Java, Android Views/XML.
+- Kotlin, Jetpack Compose, Material 3.
 - Neue UI muss auf Smartphone **und** Tablet funktionieren
   (`rememberDeviceProfile()` verwenden).
 - Keine neue Abhängigkeit ohne Begründung im PR.

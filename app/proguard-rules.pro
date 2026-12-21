@@ -1,1 +1,2 @@
-# Keep nothing special: the app has no reflection or third-party libraries.
+# Keep Compose runtime metadata.
+-keepclassmembers class kotlin.Metadata { *; }

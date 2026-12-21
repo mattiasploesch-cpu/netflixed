@@ -1,12 +1,13 @@
 # Netflixed
 
-Native Android-App in reinem Java mit dem Paket `at.libmatti.netflixed`.
-Oberfläche: klassisches Android-View/XML (`MainActivity.java`, `VersionUtil.java`).
+Native Android-App in Kotlin mit Jetpack Compose und Material 3, Paket
+`at.libmatti.netflixed`.
 
 Für Morphe gibt es ein eigenes Patch-Repo:
 [mattiasploesch-cpu/mattis-patches](https://github.com/mattiasploesch-cpu/mattis-patches).
-Der Beispiel-Patch zielt auf `VersionUtil.getLabel()` und ersetzt den
-Rückgabewert per Java-Extension.
+Der Beispiel-Patch zielt auf `VersionUtil.getLabel()` (`VersionUtil.kt` mit
+`@file:JvmName("VersionUtil")`) und ersetzt den Rückgabewert per
+Java-Extension.
 
 Das Repository enthält die komplette GitHub-Infrastruktur:
 
@@ -37,7 +38,6 @@ Voraussetzungen: JDK 17 oder 21 und Android SDK (`ANDROID_HOME` oder
 Basis in `app/build.gradle.kts`:
 
 ```kotlin
-// app/build.gradle.kts
 val appVersionName = "1.0.0"
 val appVersionCode = 10000
 ```
