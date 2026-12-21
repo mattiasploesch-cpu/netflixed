@@ -109,6 +109,10 @@ apply_role() {
   local users=("$@")
   ((${#users[@]})) || return 0
   for user in "${users[@]}"; do
+    if [[ "$user" == "$OWNER" ]]; then
+      echo "  @$user -> $permission (Owner, bereits gesetzt)"
+      continue
+    fi
     run gh api --method PUT "repos/$REPO/collaborators/$user" -f permission="$permission" >/dev/null
     echo "  @$user -> $permission"
   done
