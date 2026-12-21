@@ -86,8 +86,9 @@ Regeln:
 - Drittanbieter-Actions werden über Major-Tag gepinnt und von Dependabot
   aktualisiert. Für sicherheitskritische Actions ist ein voller Commit-SHA
   das Ziel; Abweichungen werden im PR begründet.
-- Secrets sind ausschließlich im Environment `release` hinterlegt und dort
-  durch einen Required Reviewer (Owner) geschützt.
+- Secrets sind im Repository bzw. Environment `release` hinterlegt. Das
+  Environment hat keinen Required Reviewer und keine Branch-Policy, damit ein
+  Tag-Push das Release automatisch startet.
 - OIDC (`id-token: write`) wird nur für Build-Provenance/Attestation genutzt.
 
 ### Secret-Inventar
@@ -107,8 +108,8 @@ kennzeichnen.
 
 ## 6. Releases
 
-- Environment `release` mit Required Reviewer = Owner.
-- Tag `v*` nur vom Owner oder nach Freigabe.
+- Environment `release` ohne Required Reviewer und ohne Branch-Policy.
+- Tag `v*` nur vom Owner. `vX.Y.Z` erzeugt ein normales Release, `vX.Y.Z-dev*` ein Vorabrelease.
 - Release-Artefakte werden mit SHA-256 und Build-Provenance veröffentlicht.
 - Nightly-Pre-Releases (`nightly`-Tag) sind nicht signiert und nicht
   supportet; sie überschreiben sich gegenseitig.

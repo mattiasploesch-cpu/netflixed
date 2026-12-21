@@ -2,9 +2,9 @@
 
 | Workflow | Auslöser | Aufgabe |
 | --- | --- | --- |
-| `build.yml` | Push auf `main`, manuell | Build & Lint über `buildscripts/android_app.yml` |
+| `build.yml` | Push auf `main`, manuell | Build & Lint über `mattiasploesch-cpu/actions` |
 | `pr-checks.yml` | Pull Request | Conventional-Commits-Titel + Build & Lint |
-| `release.yml` | Tag `v*`, manuell | Signiertes Release, Changelog, Patches, Assets |
+| `release.yml` | Tag `v*`, manuell | Signiertes Release, Changelog, Patches, Assets (Tag `vX.Y.Z` normal, `vX.Y.Z-dev*` Prerelease) |
 | `nightly.yml` | täglich 02:00 UTC, manuell | Nightly-Pre-Release |
 | `wrapper-validation.yml` | Push, PR, manuell | Gradle-Wrapper prüfen (Pflicht-Check) |
 | `pr-labeler.yml` | PR | Labels nach geänderten Pfaden |
@@ -16,6 +16,9 @@
 | `access-audit.yml` | wöchentlich, manuell | Rechte-Audit gegen Policy |
 | `stale.yml`, `lock-threads.yml` | täglich | Inaktive Issues/PRs pflegen |
 | `welcome.yml`, `auto-assign.yml`, `pr-size.yml` | Events | Beitragende unterstützen |
+
+Alle Einträge sind Aufrufer (`uses: mattiasploesch-cpu/actions/.github/workflows/<name>.yml@main`).
+Die Schritte liegen im Repo `mattiasploesch-cpu/actions`.
 
 ## Lokale Prüfungen
 

@@ -13,35 +13,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  title:
-    name: PR title
-    runs-on: ubuntu-latest
-    steps:
-      - uses: amannn/action-semantic-pull-request@v6
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          types: |
-            feat
-            fix
-            docs
-            refactor
-            perf
-            test
-            build
-            ci
-            chore
-          requireScope: false
-          subjectPattern: ^[A-Z].+$
-          subjectPatternError: |
-            Der PR-Titel muss mit einem Großbuchstaben beginnen.
-            Beispiel: "feat: Erste Oberfläche hinzufügen"
-
-  build:
-    name: Build & lint
-    uses: mattiasploesch-cpu/buildscripts/.github/workflows/android_app.yml@main
+  checks:
+    name: PR checks
+    uses: mattiasploesch-cpu/actions/.github/workflows/pr_checks.yml@main
     with:
       app_name: netflixed
       gradle_property_prefix: netflixed
       play: true
-      upload_artifacts: false

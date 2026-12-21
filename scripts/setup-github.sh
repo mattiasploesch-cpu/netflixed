@@ -86,19 +86,20 @@ run gh api --method PUT "repos/$REPO/actions/permissions/workflow" \
   -F can_approve_pull_request_reviews=false
 
 # --- Release environment ---------------------------------------------------
-echo "==> Environment 'release' mit Owner-Freigabe"
-owner_id="$(gh api "users/$OWNER" --jq '.id')"
-env_payload="$(jq -n --argjson id "$owner_id" '{
+# No required reviewer and no branch policy: tag pushes must publish a
+# release automatically.
+echo "==> Environment 'release' ohne Pflicht-Freigabe"
+env_payload="$(jq -n '{
   wait_timer: 0,
   prevent_self_review: false,
-  reviewers: [{ type: "User", id: $id }],
-  deployment_branch_policy: { protected_branches: true, custom_branch_policies: false }
+  reviewers: [],
+  deployment_branch_policy: null
 }')"
 if $APPLY; then
   printf '%s' "$env_payload" | gh api --method PUT "repos/$REPO/environments/release" --input - >/dev/null
-  echo "release: erforderlicher Reviewer @$OWNER"
+  echo "release: keine Pflicht-Freigabe, keine Branch-Policy"
 else
-  echo "dry-run: würde Environment 'release' mit Reviewer @$OWNER setzen"
+  echo "dry-run: würde Environment 'release' ohne Reviewer und ohne Branch-Policy setzen"
 fi
 
 # --- Collaborators ---------------------------------------------------------

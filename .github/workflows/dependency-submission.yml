@@ -11,12 +11,4 @@ permissions:
 jobs:
   submit:
     name: Submit dependency graph
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: "17"
-      - uses: gradle/actions/dependency-submission@v4
+    uses: mattiasploesch-cpu/actions/.github/workflows/dependency_submission.yml@main

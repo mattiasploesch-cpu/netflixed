@@ -184,7 +184,9 @@ echo
 echo "==> Environment 'release'"
 if env_json="$(gh api "repos/$REPO/environments/release" 2>/dev/null)"; then
   reviewers="$(jq -r '.protection_rules | map(select(.type == "required_reviewers")) | length' <<<"$env_json")"
-  (( reviewers >= 1 )) && ok "Release benötigt Freigabe" || drift "Release hat keinen Required Reviewer"
+  (( reviewers == 0 )) && ok "Release ohne Pflicht-Freigabe (Tag-Push läuft automatisch)" || drift "Release verlangt Required Reviewer"
+  branch_policy="$(jq -r '.deployment_branch_policy != null' <<<"$env_json")"
+  [[ "$branch_policy" == "false" ]] && ok "Release ohne Branch-Policy (auch Tag-Refs erlaubt)" || drift "Release hat eine Deployment-Branch-Policy"
 else
   drift "Environment 'release' fehlt"
 fi
